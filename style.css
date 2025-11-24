@@ -1,0 +1,68 @@
+css
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(to right, #0f2027, #203a43, #2c5364);
+  color: white;
+  line-height: 1.6;
+  padding: 20px;
+}
+
+/* Container centralizado e responsivo */
+.container {
+  max-width: 900px;
+  width: 90%;
+  margin: auto;
+  font-size: 1.2em;
+}
+
+/* Títulos */
+h1, h2 {
+  color: #00c3ff;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+/* Seções com fundo suave */
+.section {
+  background-color: rgba(255, 255, 255, 0.05);
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 10px;
+}
+
+/* Botões */
+.button {
+  display: inline-block;
+  padding: 10px 20px;
+  background-color: #00c3ff;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+  margin-top: 10px;
+  transition: background 0.3s;
+}
+
+.button:hover {
+  background-color: #009ccc;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+  .container {
+    font-size: 1em;
+  }
+
+  h1, h2 {
+    font-size: 1.5em;
+  }
+}
+
+
+

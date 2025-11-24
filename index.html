@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <!DOCTYPE html>
+  <html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   
+  <title>Learning</title>
+  <style>
+    /* Estilo padrão para desktop */
+body {
+  font-size: 18px;
+  padding: 40px;
+}
+
+/* Tablet (telas até 768px) */
+@media (max-width: 768px) {
+  body {
+    font-size: 16px;
+    padding: 20px;
+  }
+}
+
+/* Celular (telas até 480px) */
+@media (max-width: 480px) {
+  body {
+    font-size: 14px;
+    padding: 10px;
+  }
+}
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: url(pngtree-text-on-walllearn-english-talking-success-studying-photo-image_15681542.jpg);
+    }
+    header {
+      background: #1c1c1c;
+      color: #ccc;
+      padding: 10px;
+      text-align: center;
+    }
+    nav {
+      display: flex;
+      justify-content: space-around;
+      background: #eee;
+      padding: 10px;
+    }
+    nav button {
+      padding: 10px;
+      cursor: pointer;
+    }
+    .container {
+      padding: 20px;
+    }
+    .post {
+      background: url(pngtree-text-on-walllearn-english-talking-success-studying-photo-image_15681542.jpg);
+      margin-bottom: 20px;
+      padding: 15px;
+      border-radius: 8px;
+    }
+    .actions {
+      margin-top: 10px;
+    }
+    .section {
+      display: none;
+      background: white;
+      margin-top: 20px;
+      padding: 15px;
+      border-radius: 8px;
+    }
+    .visible {
+      display: block !important;
+    }
+    .message {
+
+      padding: 10px;
+      background: #dff0d8;
+      border-radius: 5px;
+    }
+    @media (max-width: 600px) {
+      nav {
+        flex-direction: column;
+      }
+    }
+    .wave-text {
+      display: inline-block;
+      font-size: 2em;
+      font-weight: bold;
+    }
+
+    .wave-text span {
+      display: inline-block;
+      animation: wave 1.5s infinite;
+      animation-delay: calc(var(--i) * 0.1s);
+    }
+
+    @keyframes wave {
+      0%, 100% {
+        transform: translateY(0);
+      }
+      50% {
+        transform: translateY(-10px);
+      }
+    }
+  </style>
+</head>
+<body>
+  <h1 class="wave-text">
+    <span style="--i:1">W</span>
+    <span style="--i:2">e</span>
+    <span style="--i:3">l</span>
+    <span style="--i:4">c</span>
+    <span style="--i:5">o</span>
+    <span style="--i:6">m</span>
+
+    <span style="--i:7">e</span>
+    <span style="--i:8">to</span>
+    <span style="--i:9">S</span>
+    <span style="--i:10">p</span>
+    <span style="--i:11">e</span>
+    <span style="--i:11">a</span>
+    <span style="--i:11">k</span>
+    <span style="--i:11">u</span>
+    <span style="--i:11">p</span>
+  </h1>
+
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Aprender é a chave, praticar é o caminho, compartilhar é a missão</h1>
+</header>
+
+<nav>
+  <button id="btn-feed">Inicio</button>
+  <button id="btn-friends">Amigos</button>
+  <button id="btn-messages">Sobre o site</button>
+  <button id="btn-notifications">Notificações</button>
+</nav>
+
+<div class="container">
+  <div id="feed" class="section visible">
+    <div class="post">
+      <h3>Website</h3>
+      <p>Bem-vindo à SpeakUp — onde sua jornada começa! <p></p> 
+<p>Descubra ferramentas, conteúdos e conexões que vão transformar sua experiência online.</p>
+
+      <div class="actions">
+        <button onclick="curtir(this)">Curtir</button>
+        <span>0 curtidas</span>
+        <br><br>
+        
+        <div class="comentarios"></div>
+      </div>
+    </div>
+  </div>
+
+  <div id="friends" class="section">
+    <p>© SpeakUp. </p>
+      <p></p>Todos os direitos reservados.</p>  
+<p> Desenvolvido com ❤️ para pessoas que querem crescer</p>
+    
+    </ul>
+  </div>
+
+  <div id="messages" class="section">
+    <h2>Missão</h2>
+    <p>Conectando pessoas, ideias e oportunidades."* </p> 
+ <p></p>Nosso objetivo é oferecer uma plataforma simples, rápida e útil para quem busca aprender, compartilhar e evoluir todos os dias.</p>
+  </div>
+
+  <div id="notifications" class="section">
+    <h2>Notificações</h2>
+    
+
+    <div id="notifications-list"></div>
+  </div>
+</div>
+
+<script>
+  const messages = [
+    { from: "João", text: "Olá, tudo bem?" },
+    { from: "Carla", text: "Vamos estudar juntos amanhã?" }
+  ];
+
+  const notifications = [
+   "Entre agora e transforme seu conhecimento!", 
+"Cadastre-se grátis e comece a explorar!",
+"Descubra o que você pode fazer com apenas um clique."
+
+  ];
+
+  function hideAllSections() {
+    document.querySelectorAll('.section').forEach(sec => sec.classList.remove('visible'));
+  }
+
+  document.getElementById('btn-feed').onclick = () => {
+    hideAllSections();
+    document.getElementById('feed').classList.add('visible');
+  };
+  document.getElementById('btn-friends').onclick = () => {
+    hideAllSections();
+    document.getElementById('friends').classList.add('visible');
+  };
+  document.getElementById('btn-messages').onclick = showMessages;
+  document.getElementById('btn-notifications').onclick = showNotifications;
+
+  function showMessages() {
+    hideAllSections();
+    document.getElementById('messages').classList.add('visible');
+    const list = document.getElementById('messages-list');
+    list.innerHTML = '';
+    messages.forEach(msg => { const div = document.createElement('div');
+      div.classList.add('message');
+      div.innerHTML = `<strong>msg.from:</strong>{msg.text}`;
+      list.appendChild(div);
+    });
+  }
+
+  function sendMessage() {
+    const text = document.getElementById('messageText').value.trim();
+    if (text) {
+      messages.push({ from: "Você", text });
+      showMessages();
+      document.getElementById('messageText').value = '';
+    }
+  }
+
+  function showNotifications() {
+    hideAllSections();
+    document.getElementById('notifications').classList.add('visible');
+    const list = document.getElementById('notifications-list');
+    list.innerHTML = '';
+    notifications.forEach(note => {
+      const p = document.createElement('p');
+      p.textContent = note;
+      list.appendChild(p);
+    });
+  }
+
+  function curtir(btn) {
+    const span = btn.nextElementSibling;
+    let curtidas = parseInt(span.textContent) || 0;
+    curtidas++;
+    span.textContent = `${curtidas} curtidas`;
+  }
+
+  function comentar(e, input) {
+    if (e.key === "Enter") {
+      const comentario = input.value.trim();
+      if (comentario) {
+        const div = document.createElement('div');
+        div.textContent = comentario;
+        input.nextElementSibling.appendChild(div);
+        input.value = '';
+      }
+    }
+ }
+</script>
+
+</body>
+
+<!-- RODAPÉ -->
+<footer class="footer">
+  <div class="footer-content">
+    <p>&copy; 2025 RedeOne English. Todos os direitos reservados.</p>
+    <div class="footer-links">
+      <a href="login.html">criar conta</a>
+      <a href="https://wa.me/+244954386377">Contato</a>
+      <a href="https://Instagram.com/eucli_des_244">Instagram</a>
+    </div>
+  </div>
+</footer>
+
+<style>
+  .footer {
+    background-color: #1c1c1c;
+    color: #ccc;
+    padding: 30px 20px;
+    text-align: center;
+    font-family: 'Poppins', sans-serif;
+  }
+
+  .footer a {
+    color: #00c3ff;
+    margin: 0 10px;
+    text-decoration: none;
+    font-weight: 500;
+  }
+
+  .footer a:hover {
+    text-decoration: underline;
+  }
+
+  .footer-content {
+    max-width: 900px;
+    margin: auto;
+  }
+</style>

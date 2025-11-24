@@ -1,0 +1,185 @@
+
+<!DOCTYPE html>
+<html lang="pt-Eng">
+<head>
+  <!DOCTYPE html>
+  <html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   
+  <title>Login</title>
+  <style>
+    /* Estilo padrão para desktop */
+body {
+  font-size: 18px;
+  padding: 40px;
+}
+
+/* Tablet (telas até 768px) */
+@media (max-width: 768px) {
+  body {
+    font-size: 16px;
+    padding: 20px;
+  }
+}
+
+/* Celular (telas até 480px) */
+@media (max-width: 480px) {
+  body {
+    font-size: 14px;
+    padding: 10px;
+  }
+}
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+       background: linear-gradient(to right, #0f2027, #203a43, #2c5364);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+    }
+
+    .wave-text {
+      font-size: 26px;
+      font-weight: bold;
+      color: #fff;
+      margin-bottom: 30px;
+      display: flex;
+      gap: 3px;
+    }
+
+    .wave-text span {
+      display: inline-block;
+      animation: wave 1.5s infinite;
+    }
+
+    .wave-text span:nth-child(even) {
+      animation-delay: 0.1s;
+    }
+
+    .wave-text span:nth-child(odd) {
+      animation-delay: 0.2s;
+    }
+
+    @keyframes wave {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-10px); }
+    }
+
+    .container {
+      background: white;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 0 20px rgba(0,0,0,0.1);
+
+      
+
+    input {
+      width: 90%;
+      padding: 10px;
+      margin: 10px 0;
+      border: 1px solid #ddd;
+      border-radius: 5px;
+    }
+
+    .button {
+      padding: 10px 20px;
+      background: burlywood;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      margin-top: 10px;
+      transition: 0.3s;
+    }
+
+    .button:hover {
+      background: burlywood;
+    }
+
+    .error {
+      color: red;
+      font-size: 14px;
+      margin-top: 5px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="wave-text">
+    <span>B</span><span>e</span><span>m</span><span>-</span><span>v</span><span>i</span><span>n</span><span>d</span><span>o</span>
+    <span>a</span><span>o</span>
+    <span>m</span><span>e</span><span>u</span>
+    <span>s</span><span>i</span><span>t</span><span>e</span><span>!</span>
+  </div>
+
+  <div class="container">
+    <h2>Criar Conta</h2>
+    <form id="form">
+      <input type="text" id="nome" placeholder="Nome"><br>
+      <input type="email" id="email" placeholder="Email"><br>
+      <input type="password" id="senha" placeholder="Senha"><br>
+      <div id="erro" class="error"></div>
+      <button class="button" type="submit">Criar Conta</button>
+    </form>
+  </div>
+
+  <script>
+    
+    const erro = document.getElementById('erro');
+
+    form.addEventListener('submit', function(e) {
+      e.preventDefault();
+      const nome = document.getElementById('nome').value.trim();
+      const email = document.getElementById('email').value.trim();
+      const senha = document.getElementById('senha').value.trim();
+
+      if (!nome || !email || !senha) {
+        erro.textContent = "Preencha todos os campos para continuar.";
+      } else {
+        erro.textContent = "";
+        window.location.href = "parte3.html";
+      }
+    });
+  </script>
+
+<!-- RODAPÉ -->
+<footer class="footer">
+  <div class="footer-content">
+    <p>&copy; 2025 RedeOne English. Todos os direitos reservados.</p>
+    <div class="footer-links">
+      <a href="index.html">Voltar</a>
+      <a href="https://wa.me/+244954386377">Contato</a>
+      <a href="https://Instagram.com/eucli_des_244">Instagram</a>
+    </div>
+  </div>
+</footer>
+
+<style>
+  .footer {
+    background-color: #1c1c1c;
+    color: #ccc;
+    padding: 30px 20px;
+    text-align: center;
+    font-family: 'Poppins', sans-serif;
+  }
+
+  .footer a {
+    color: #00c3ff;
+    margin: 0 10px;
+    text-decoration: none;
+    font-weight: 500;
+  }
+
+  .footer a:hover {
+    text-decoration: underline;
+  }
+
+  .footer-content {
+    max-width: 900px;
+    margin: auto;
+  }
+</style>

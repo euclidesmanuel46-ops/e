@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Social</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1></h1>
+  <div class="post-box">
+    <h2>Create feedbek</h2>
+    <input type="text" id="postInput" placeholder="What’s on your mind?">
+    <button onclick="createPost()">Post</button>
+  </div>
+
+  <div id="posts">
+    <div class="post">
+      <strong>Euclides Fançony</strong>
+      <p>Hello, Erica</p>
+      <div class="actions">
+        <span onclick="like(this)">👍 Like</span> <span class="count">2 likes</span>
+        <span>💬 Comment</span>
+      </div>
+    </div>
+
+    <div class="post">
+      <strong>Erica Smith</strong>
+      <p>how are you Euclides.</p>
+      <div class="actions">
+        <span onclick="like(this)">👍 Like</span>
+        <span>💬 Comment</span>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
